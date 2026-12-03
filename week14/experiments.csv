@@ -1,5 +1,5 @@
 version,date,change,base_version,data,train,L1,L2,L3,L4,L5,latency_ms,seeds,episodes,onnx,note
 v_start,12/03,(시작) my_policy_v3.onnx,-,-,-,87.4,10.8,33.5,25.8,25.9,0.519,0,1,outputs\week11\my_policy_v3.onnx,출발점
 v1_dr,12/03,"+밝기·노이즈 랜덤화 1.5k, 이어서 3ep",v_start,2856,BC 3ep,79.6,10.7,37.8,30.6,24.1,0.465,0,1,outputs\week14\v1_dr.onnx,예시 실험
-v1_dr,12/03,"(확정 재평가) +밝기·노이즈 랜덤화 1.5k, 이어서 3ep",v_start,-,-,76.0,27.8,28.9,25.7,9.8,0.514,0/1/2,2,outputs\week14\v1_dr.onnx,기각: 탐색 L1 하락
+v1_dr,12/03,"(확정 재평가) +밝기·노이즈 랜덤화 1.5k, 이어서 3ep",v_start,-,-,76.0,27.8,28.9,25.7,9.8,0.514,0/1/2,2,outputs\week14\v1_dr.onnx,기각(분포 변화 가설): 탐색 L1 5점 이상 하락
 v_start,12/03,(확정 재평가) (시작) my_policy_v3.onnx,-,-,-,87.2,29.2,44.5,27.1,13.8,0.469,0/1/2,2,outputs\week14\my_policy_best.onnx,확정
